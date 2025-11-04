@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ye Lwin Aung — Portfolio</title>
+  <meta name="description" content="Portfolio of Ye Lwin Aung, third-year Computer Science student at the University of Birmingham." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row between center">
+      <a class="brand" href="#top" aria-label="Home">YA</a>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn ghost" href="./Ye_Aung_CS_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="hero">
+    <div class="container grid hero-grid">
+      <section>
+        <h1>Ye Lwin Aung</h1>
+        <p class="subtitle">Third-year BSc Computer Science · University of Birmingham</p>
+        <p class="tagline">I like turning ideas into usable demos. Recently: a browser-playable Lunar Lander with a trained PPO agent, and a Video-Caption tool that converts audio/video to text.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="mailto:jamesaung1111@gmail.com">Email me</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://github.com/Jim6942" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ye-aung-40a691297" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </section>
+      <aside class="hero-card" aria-hidden="true">
+        <div class="glass">
+          <div class="stat">
+            <span class="k">2</span>
+            <span class="label">Live projects</span>
+          </div>
+          <div class="stat">
+            <span class="k">RL</span>
+            <span class="label">Gymnasium + SB3</span>
+          </div>
+          <div class="stat">
+            <span class="k">FS</span>
+            <span class="label">Full-stack demos</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <p class="section-intro">Problem → Approach → Result, with quick links to live demos and code.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="thumb thumb-gradient" aria-hidden="true"><img src="lunar_lander.png"></div>
+          <div class="card-body">
+            <h3>Lunar Lander — RL Playground</h3>
+            <p class="meta">React + TypeScript · FastAPI · Gymnasium (LunarLander-v3) · Stable-Baselines3 (PPO)</p>
+            <ul class="bullets">
+              <li>Fly the lander or watch a trained PPO agent in the browser.</li>
+              <li>Small REST API for create/reset/step, returns base64 WEBP frames; duel mode with shared seeds.</li>
+              <li>Frontend on Netlify, API on Render; handled CORS, latency, and session recovery.</li>
+            </ul>
+            <div class="links">
+              <a class="btn" href="https://ailunarlander.netlify.app/" target="_blank" rel="noopener">Live</a>
+              <a class="btn ghost" href="https://github.com/Jim6942/Reinforcement-Learning-OpenAI-Gym" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb thumb-gradient" aria-hidden="true"><img src="caption.png"></div>
+          <div class="card-body">
+            <h3>Video-Caption — Audio/Video → Transcript</h3>
+            <p class="meta">React + FastAPI · CLI · Drag-and-drop UI</p>
+            <ul class="bullets">
+              <li>Uploads audio/video and returns clean transcript or <code>.srt</code>.</li>
+              <li>Inline player, progress, and one-click Copy/Download.</li>
+              <li>Simple CLI for single files or folders.</li>
+            </ul>
+            <div class="links">
+              <a class="btn" href="https://video-caption-shgi.onrender.com" target="_blank" rel="noopener">Live</a>
+              <a class="btn ghost" href="https://github.com/Jim6942/Video-Caption" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill">
+          <h4>Languages</h4>
+          <p>TypeScript, JavaScript, Python, Java, C++</p>
+        </div>
+        <div class="skill">
+          <h4>Frameworks</h4>
+          <p>React, FastAPI, Gymnasium, Stable-Baselines3</p>
+        </div>
+        <div class="skill">
+          <h4>Tools</h4>
+          <p>Git, Docker, Netlify, Render</p>
+        </div>
+        <div class="skill">
+          <h4>Focus Areas</h4>
+          <p>Full-stack demos, RL playgrounds, UI state management</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About</h2>
+      <p class="about-text">I enjoy building small, polished tools that make concepts feel real in the browser. I care about clean interfaces, helpful micro-copy, and responsive performance. I’m looking for internship and graduate opportunities where I can contribute to product-facing engineering, learn from experienced teammates, and keep shipping.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:jamesaung1111@gmail.com">
+          <span class="label">Email</span>
+          <span class="value">jamesaung1111@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Jim6942" target="_blank" rel="noopener">
+          <span class="label">GitHub</span>
+          <span class="value">github.com/Jim6942</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/ye-aung-40a691297" target="_blank" rel="noopener">
+          <span class="label">LinkedIn</span>
+          <span class="value">ye-aung-40a691297</span>
+        </a>
+        <a class="contact-card" href="./Ye_Aung_CS_CV.pdf" target="_blank" rel="noopener">
+          <span class="label">CV</span>
+          <span class="value">Download PDF</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
